@@ -1,16 +1,10 @@
-## Hi there 👋
-
-<!--
-**dongdongyiqi/dongdongyiqi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👋 欢迎来到我的主页！
+ 
+🚀 我正在探索计算机底层的世界，梦想是写出属于自己的操作系统！
+ 
+🔥 我的核心项目：
+• 🧹 清风系统 (Breeze Cleaner)：使用原生 C++ 打造的 macOS 进程管理与温控中控台，自带双层白名单保护。
+• 🧮 通用常量库 (UniversalConstants)：支持动态计算百万位精度的硬核数学/物理常量库（双模式/GMP）。
+• 💻 NovaLang：基于 C++20 纯手写的编程语言解释器（包含词法、语法分析和 AST）。
+• 🌐 DevHub：我的极客工具箱与作品发布主页。 
+“保持好奇，保持硬核。” 
